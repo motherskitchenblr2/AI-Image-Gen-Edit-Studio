@@ -14,7 +14,7 @@ click==8.3.1
 cryptography==46.0.3
 distro==1.9.0
 dnspython==2.8.0
-ecdsa==0.19.1
+ecdsa==0.19.2
 email-validator==2.3.0
 fastapi==0.104.1
 flake8==7.3.0
